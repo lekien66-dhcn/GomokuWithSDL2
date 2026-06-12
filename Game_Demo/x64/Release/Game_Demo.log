@@ -1,0 +1,5 @@
+﻿  Game_Demo.cpp
+SDLMain.lib(SDL_win32_main.obj) : error LNK2001: unresolved external symbol SDL_main
+SDLMain.lib(SDL_win32_main.obj) : error LNK2001: unresolved external symbol __imp_fprintf
+SDLMain.lib(SDL_win32_main.obj) : error LNK2001: unresolved external symbol __imp___iob_func
+D:\repos\Game_Demo\x64\Release\Game_Demo.exe : fatal error LNK1120: 3 unresolved externals

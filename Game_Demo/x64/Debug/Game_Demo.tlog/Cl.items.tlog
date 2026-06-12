@@ -1,0 +1,7 @@
+E:\User\My Projects\Gomoku\Game_Demo\src\app\main.cpp;E:\User\My Projects\Gomoku\Game_Demo\x64\Debug\main.obj
+E:\User\My Projects\Gomoku\Game_Demo\src\core\Game.cpp;E:\User\My Projects\Gomoku\Game_Demo\x64\Debug\Game.obj
+E:\User\My Projects\Gomoku\Game_Demo\src\logic\GameLogic.cpp;E:\User\My Projects\Gomoku\Game_Demo\x64\Debug\GameLogic.obj
+E:\User\My Projects\Gomoku\Game_Demo\src\render\Board.cpp;E:\User\My Projects\Gomoku\Game_Demo\x64\Debug\Board.obj
+E:\User\My Projects\Gomoku\Game_Demo\src\services\PersistenceService.cpp;E:\User\My Projects\Gomoku\Game_Demo\x64\Debug\PersistenceService.obj
+E:\User\My Projects\Gomoku\Game_Demo\src\services\RuleService.cpp;E:\User\My Projects\Gomoku\Game_Demo\x64\Debug\RuleService.obj
+E:\User\My Projects\Gomoku\Game_Demo\src\ui\Button.cpp;E:\User\My Projects\Gomoku\Game_Demo\x64\Debug\Button.obj

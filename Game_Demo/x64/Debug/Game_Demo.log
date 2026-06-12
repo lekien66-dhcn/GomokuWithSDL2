@@ -1,0 +1,8 @@
+﻿  main.cpp
+  Game.cpp
+  GameLogic.cpp
+  Board.cpp
+  PersistenceService.cpp
+  RuleService.cpp
+  Generating Code...
+  Game_Demo.vcxproj -> E:\User\My Projects\Gomoku\x64\Debug\Game_Demo.exe
